@@ -1,0 +1,26 @@
+{
+  "name": "tugas-mandiri-eka",
+  "version": "1.0.0",
+  "description": "Proyek ini adalah website portofolio pribadi yang dibuat sebagai bagian dari tugas praktik mata kuliah *Teknologi Informasi dan Komunikasi / Pengembangan Web Dasar*. Website ini terdiri dari tiga file utama:  \r - index.html — struktur halaman  \r - style.css — tampilan dan layout  \r - script.js — interaktivitas dasar",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ekalucucomel9/webdev-eka-portofolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ekalucucomel9/webdev-eka-portofolio/issues"
+  },
+  "homepage": "https://github.com/ekalucucomel9/webdev-eka-portofolio#readme",
+  "dependencies": {
+    "ekspress": "^1.0.0"
+  },
+  "devDependencies": {}
+}
